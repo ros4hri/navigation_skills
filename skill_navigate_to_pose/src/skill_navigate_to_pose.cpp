@@ -82,7 +82,7 @@ nav2_util::CallbackReturn SkillNavigateToPose::on_shutdown(
 
 rclcpp_action::GoalResponse SkillNavigateToPose::handle_goal(
   const rclcpp_action::GoalUUID & /*uuid*/,
-  std::shared_ptr<const NavigateToPoseSkill::Goal> /*goal*/)
+  std::shared_ptr<const NavigateToPoseSkill::Goal>/*goal*/)
 {
   RCLCPP_INFO(get_logger(), "SkillNavigateToPose received a new goal");
   if (!navigate_to_pose_client_->action_server_is_ready()) {
