@@ -1,0 +1,21 @@
+# Goal
+std_skills/Meta skill_meta
+
+# action message for the 'NavigateToZone'. 
+string zone_name
+---
+# Result
+std_skills/Result skill_result
+
+# action message for the 'NavigateToZone'. 
+std_msgs/Empty result
+---
+# Feedback
+std_skills/Feedback skill_feedback
+
+# action message for the 'NavigateToZone'. 
+geometry_msgs/PoseStamped current_pose
+builtin_interfaces/Duration navigation_time
+builtin_interfaces/Duration estimated_time_remaining
+int16 number_of_recoveries
+float32 distance_remaining
