@@ -2,6 +2,9 @@
 Changelog for package skill_navigate_to_pose
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+
 0.1.0 (2025-02-18)
 ------------------
 * linters
