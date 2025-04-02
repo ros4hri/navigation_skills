@@ -107,6 +107,7 @@ void SkillNavigateToZone::navigate_to_zone(
 
   pal_nav2_msgs::action::NavigateToZone::Goal nav_goal;
   nav_goal.zone_name = skill_goal->zone_name;
+  nav_goal.succeed_on_zone_entry = skill_goal->succeed_on_zone_entry;
 
   auto future = navigate_to_zone_client_->async_send_goal(nav_goal);
   if (future.wait_for(std::chrono::seconds(3)) != std::future_status::ready) {

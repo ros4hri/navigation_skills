@@ -3,6 +3,7 @@ std_skills/Meta skill_meta
 
 # action message for the 'NavigateToZone'. 
 string zone_name
+bool succeed_on_zone_entry False
 ---
 # Result
 std_skills/Result skill_result
