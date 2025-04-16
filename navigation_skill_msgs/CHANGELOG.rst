@@ -2,6 +2,12 @@
 Changelog for package navigation_skill_msgs
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* feat: succeed on zone entry
+* feat: navigate to zone skill
+* Contributors: josegarcia
+
 0.2.0 (2025-03-12)
 ------------------
 * Merge branch 'feat/navigate-to-waypoint-skill' into 'main'

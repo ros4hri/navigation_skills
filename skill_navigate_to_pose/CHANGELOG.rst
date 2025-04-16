@@ -2,6 +2,9 @@
 Changelog for package skill_navigate_to_pose
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+
 0.2.0 (2025-03-12)
 ------------------
 
