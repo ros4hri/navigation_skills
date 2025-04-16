@@ -2,8 +2,8 @@
 Changelog for package navigation_skill_msgs
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.3.0 (2025-04-16)
+------------------
 * feat: succeed on zone entry
 * feat: navigate to zone skill
 * Contributors: josegarcia

@@ -2,8 +2,8 @@
 Changelog for package skill_navigate_to_zone
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.3.0 (2025-04-16)
+------------------
 * Update package.xml
 * feat: succeed on zone entry
 * feat: navigate to zone skill
