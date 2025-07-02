@@ -1,0 +1,22 @@
+# Goal
+std_skills/Meta meta
+
+# action message for the 'NavigateToWaypoint'. 
+string waypoint_name
+---
+# Result
+std_skills/Result result
+
+# action message for the 'NavigateToWaypoint'. 
+std_msgs/Empty navigation_result
+---
+# Feedback
+std_skills/Feedback feedback
+
+# action message for the 'NavigateToWaypoint'. 
+geometry_msgs/PoseStamped current_pose
+geometry_msgs/PoseStamped target_pose
+builtin_interfaces/Duration navigation_time
+builtin_interfaces/Duration estimated_time_remaining
+int16 number_of_recoveries
+float32 distance_remaining

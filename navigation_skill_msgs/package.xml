@@ -1,0 +1,132 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>navigation_skill_msgs</name>
+  <version>0.4.0</version>
+  <description>Interfaces for PAL Navigation Skills</description>
+  <maintainer email="antonio.brandi@pal-robotics.com">Antonio Brandi</maintainer>
+  <license>PAL Robotics S.L.</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>rosidl_default_generators</buildtool_depend>
+
+  <depend>std_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>builtin_interfaces</depend>
+  <depend>std_skills</depend>
+
+  <exec_depend>rosidl_default_runtime</exec_depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+  <test_depend>ament_cmake_archlint</test_depend>
+
+  <member_of_group>rosidl_interface_packages</member_of_group>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+
+    <skill content-type="yaml">
+        id: navigate_to_pose
+        description: |
+          Make the robot autonomously navigate toward the desired pose.
+          
+          See :ref:`goal_navigation` for details.
+        interface: action
+        default_interface_path: /skill/navigate_to_pose
+        datatype: navigation_skills/action/NavigateToPose
+        functional_domains:
+          - navigation
+        parameters:
+          in:
+            - name: pose
+              type: geometry_msgs/PoseStamped
+              required: true
+              description: |
+                The coordinates of the pose that the robot must reach.
+            - name: behavior_tree
+              type: string
+              required: false
+              description: |
+                The name or the full path to an XML file with a behavior tree
+                defining the logic that the robot must use while autonomously navigate
+                towards its goal.
+            - name: meta.priority
+              type: integer
+              default: 128
+              description: Between 0 and 255. Higher value means that this skill invokation will have higher priority.
+          out:
+            - name: navigation_result
+              type: empty
+              description: |
+                The result of the navigation action. Information about the navigation
+                execution are available in the action feedback.
+    </skill>
+
+    <skill content-type="yaml">
+        id: navigate_to_waypoint
+        description: |
+          Make the robot autonomously navigate toward the desired waypoint.
+          
+          See :ref:`waypoint_navigation` for details.
+        interface: action
+        default_interface_path: /skill/navigate_to_waypoint
+        datatype: navigation_skills/action/NavigateToWaypoint
+        functional_domains:
+          - navigation
+        parameters:
+          in:
+            - name: waypoint_name
+              type: string
+              required: true
+              description: |
+                The name of the Waypoint that the robot must reach.
+            - name: meta.priority
+              type: integer
+              default: 128
+              description: Between 0 and 255. Higher value means that this skill invokation will have higher priority.
+          out:
+            - name: navigation_result
+              type: empty
+              description: |
+                The result of the navigation action. Information about the navigation
+                execution are available in the action feedback.
+    </skill>
+
+    <skill content-type="yaml">
+        id: navigate_to_zone
+        description: |
+          Make the robot autonomously navigate toward the desired zone.
+          
+          See :ref:`waypointenvironmental_annotations` for details.
+        interface: action
+        default_interface_path: /skill/navigate_to_zone
+        datatype: navigation_skills/action/NavigateToZone
+        functional_domains:
+          - navigation
+        parameters:
+          in:
+            - name: zone_name
+              type: string
+              required: true
+              description: |
+                The name of the Zone that the robot must reach.
+            - name: succeed_on_zone_entry
+              type: boolean
+              required: false
+              description: |
+                Whether the navigation action should be considered successful
+                when the robot enters the zone or when it reaches a specific pose.
+            - name: meta.priority
+              type: integer
+              default: 128
+              description: Between 0 and 255. Higher value means that this skill invokation will have higher priority.
+          out:
+            - name: navigation_result
+              type: empty
+              description: |
+                The result of the navigation action. Information about the navigation
+                execution are available in the action feedback.
+    </skill>
+  </export>
+</package>
