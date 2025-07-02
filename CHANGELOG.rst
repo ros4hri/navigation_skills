@@ -2,8 +2,8 @@
 Changelog for package navigation_skills
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.4.0 (2025-07-02)
+------------------
 * disable pal flag for _msgs fix
 * uniform skills
 * Contributors: antoniobrandi
