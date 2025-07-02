@@ -2,6 +2,11 @@
 Changelog for package navigation_skills
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* deprecate navigation_skill_msgs
+* Contributors: antoniobrandi
+
 0.5.0 (2025-07-02)
 ------------------
 * restore msgs
