@@ -2,6 +2,11 @@
 Changelog for package navigation_skills
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* restore msgs
+* Contributors: antoniobrandi
+
 0.4.0 (2025-07-02)
 ------------------
 * disable pal flag for _msgs fix
