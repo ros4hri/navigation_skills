@@ -1,17 +1,17 @@
 # Goal
-std_skills/Meta skill_meta
+std_skills/Meta meta
 
 # action message for the 'NavigateToWaypoint'. 
 string waypoint_name
 ---
 # Result
-std_skills/Result skill_result
+std_skills/Result result
 
 # action message for the 'NavigateToWaypoint'. 
-std_msgs/Empty result
+std_msgs/Empty navigation_result
 ---
 # Feedback
-std_skills/Feedback skill_feedback
+std_skills/Feedback feedback
 
 # action message for the 'NavigateToWaypoint'. 
 geometry_msgs/PoseStamped current_pose
