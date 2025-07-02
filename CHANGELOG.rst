@@ -1,0 +1,33 @@
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Changelog for package navigation_skills
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Forthcoming
+-----------
+* disable pal flag for _msgs fix
+* uniform skills
+* Contributors: antoniobrandi
+
+0.3.0 (2025-04-16)
+------------------
+* Update changelogs
+* Update package.xml
+* feat: succeed on zone entry
+* feat: navigate to zone skill
+* Contributors: antoniobrandi, josegarcia
+
+0.2.0 (2025-03-12)
+------------------
+* Update Changelog
+* added NavigateToWaypoint skill
+* license and contributing
+* Contributors: antoniobrandi, martinaannicelli
+
+0.1.0 (2025-02-18)
+------------------
+* Update changelogs
+* linters
+* linters
+* create navigate_to_pose skill
+* initial commit
+* Contributors: antoniobrandi
