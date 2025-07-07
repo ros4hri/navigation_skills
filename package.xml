@@ -99,7 +99,7 @@
         description: |
           Make the robot autonomously navigate toward the desired zone.
           
-          See :ref:`waypointenvironmental_annotations` for details.
+          See :ref:`environmental_annotations` for details.
         interface: action
         default_interface_path: /skill/navigate_to_zone
         datatype: navigation_skills/action/NavigateToZone
