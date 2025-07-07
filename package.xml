@@ -32,7 +32,7 @@
         description: |
           Make the robot autonomously navigate toward the desired pose.
           
-          See :ref:`goal_navigation` for details.
+          See :ref:`goal-navigation` for details.
         interface: action
         default_interface_path: /skill/navigate_to_pose
         datatype: navigation_skills/action/NavigateToPose
@@ -69,7 +69,7 @@
         description: |
           Make the robot autonomously navigate toward the desired waypoint.
           
-          See :ref:`waypoint_navigation` for details.
+          See :ref:`waypoint-navigation` for details.
         interface: action
         default_interface_path: /skill/navigate_to_waypoint
         datatype: navigation_skills/action/NavigateToWaypoint
@@ -99,7 +99,7 @@
         description: |
           Make the robot autonomously navigate toward the desired zone.
           
-          See :ref:`environmental_annotations` for details.
+          See :ref:`environmental-annotations` for details.
         interface: action
         default_interface_path: /skill/navigate_to_zone
         datatype: navigation_skills/action/NavigateToZone
