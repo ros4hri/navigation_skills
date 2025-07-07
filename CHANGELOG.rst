@@ -2,8 +2,8 @@
 Changelog for package navigation_skills
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.6.1 (2025-07-07)
+------------------
 * Update package.xml
 * Contributors: antoniobrandi
 
