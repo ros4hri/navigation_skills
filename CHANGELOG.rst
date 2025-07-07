@@ -2,8 +2,8 @@
 Changelog for package navigation_skills
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.6.2 (2025-07-07)
+------------------
 * fix typo in documentation references
 * Contributors: Séverin Lemaignan
 
