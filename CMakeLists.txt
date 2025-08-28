@@ -20,6 +20,7 @@ find_package(std_skills REQUIRED)
 find_package(rosidl_default_generators REQUIRED)
 
 rosidl_generate_interfaces(${PROJECT_NAME}
+  "action/Navigate.action"
   "action/NavigateToPose.action"
   "action/NavigateToWaypoint.action"
   "action/NavigateToZone.action"

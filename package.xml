@@ -28,6 +28,45 @@
     <build_type>ament_cmake</build_type>
 
     <skill content-type="yaml">
+        id: navigate
+        description: |
+          Autonomously navigate to to a given location.
+
+          Additional advanced navigation options are exposed 
+          through the specialized :skill:`navigate_to_pose`,
+          :skill:`navigate_to_waypoint` and
+          :skill:`navigate_to_zone` skills.
+        interface: action
+        default_interface_path: /skill/navigate
+        datatype: navigation_skills/action/Navigate
+        functional_domains:
+          - navigation
+        parameters:
+          in:
+            - name: pose
+              type: geometry_msgs/PoseStamped
+              required: false
+              description: |
+                The coordinates of the pose that the robot must reach. If no reference frame
+                is specified, the pose is assumed to be relative to the robot's current position.
+
+                This parameter is mutually exclusive with `target`, and is ignored if `target`
+                is provided.
+            - name: target
+              type: string
+              required: false
+              description: |
+                The name of a predefined target that the robot must reach. Can be the name of a
+                existing waypoint (:ref:`waypoint-navigation`) or zone (:ref:`environmental-annotations`).
+
+                (in case of name conflict, waypoints are preferred over zones)
+            - name: meta.priority
+              type: integer
+              default: 128
+              description: Between 0 and 255. Higher value means that this skill invokation will have higher priority.
+    </skill>
+
+    <skill content-type="yaml">
         id: navigate_to_pose
         description: |
           Make the robot autonomously navigate toward the desired pose.
