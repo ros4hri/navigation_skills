@@ -29,6 +29,7 @@
 
     <skill content-type="yaml">
         id: navigate
+        version: "1.0.0"
         description: |
           Autonomously navigate to to a given location.
 
@@ -68,6 +69,7 @@
 
     <skill content-type="yaml">
         id: navigate_to_pose
+        version: "1.0.0"
         description: |
           Make the robot autonomously navigate toward the desired pose.
           
@@ -105,6 +107,7 @@
 
     <skill content-type="yaml">
         id: navigate_to_waypoint
+        version: "1.0.0"
         description: |
           Make the robot autonomously navigate toward the desired waypoint.
           
@@ -135,6 +138,7 @@
 
     <skill content-type="yaml">
         id: navigate_to_zone
+        version: "1.0.0"
         description: |
           Make the robot autonomously navigate toward the desired zone.
           
