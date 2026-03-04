@@ -2,8 +2,8 @@
 Changelog for package navigation_skills
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.8.0 (2026-03-04)
+------------------
 * add version to each skill, in advance of making it mandatory in the skill schema
 * Contributors: Séverin Lemaignan
 
