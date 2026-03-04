@@ -2,6 +2,12 @@
 Changelog for package navigation_skills
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* add github issue templates
+* add generic 'navigate' skill definition
+* Contributors: Séverin Lemaignan
+
 0.6.2 (2025-07-07)
 ------------------
 * fix typo in documentation references
